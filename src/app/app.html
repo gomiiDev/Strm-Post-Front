@@ -1,0 +1,7 @@
+<div class="h-screen bg-gray-50 flex flex-col">
+  <app-navbar *ngIf="shouldShowNavbar()"></app-navbar>
+
+  <main class="flex-1 flex overflow-hidden">
+    <router-outlet></router-outlet>
+  </main>
+</div>
